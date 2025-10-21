@@ -1,0 +1,169 @@
+/* === PURE BLACK & WHITE RESUME SECTION === */
+
+.resume-container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 40px;
+    background: #fff !important;
+    border: 1px solid #000 !important;
+    border-radius: 10px;
+    box-shadow: none !important;
+    font-family: 'Poppins', 'Segoe UI', sans-serif;
+    line-height: 1.7;
+    color: #000 !important;
+}
+
+/* === Header === */
+.header1 {
+    text-align: center;
+    border-bottom: 2px solid #000 !important;
+    padding-bottom: 15px;
+    margin-bottom: 25px;
+    text-transform: capitalize;
+}
+
+.header1 h1 {
+    font-size: 2.6em !important;
+    color: #000 !important;
+    font-weight: 800;
+    margin: 0;
+}
+
+.headerh1 {
+    font-size: 1.2em !important;
+    margin-top: 8px;
+    color: #000 !important;
+    text-transform: uppercase;
+}
+
+/* === Layout === */
+.content {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.left-column1,
+.right-column {
+    padding: 25px;
+    border-radius: 8px;
+    background: #fff !important;
+    box-shadow: none !important;
+    color: #000 !important;
+    border: 1px solid #000 !important;
+}
+
+/* === Section Titles === */
+.left-column1 h3,
+.right-column h3 {
+    font-size: 1.3em !important;
+    text-transform: uppercase;
+    border-bottom: 2px solid #000 !important;
+    padding-bottom: 5px;
+    margin-bottom: 12px;
+    color: #000 !important;
+}
+
+/* === Lists === */
+.left-column1 ul,
+.right-column ul {
+    list-style-type: disc !important;
+    padding-left: 25px;
+    margin: 0;
+}
+
+.left-column1 ul li,
+.right-column ul li {
+    background: none !important;
+    color: #000 !important;
+    border: none !important;
+    padding: 5px 0;
+    font-weight: 500;
+}
+
+/* === Experience & Education === */
+.experience-item,
+.education-item {
+    position: relative;
+    padding-left: 20px;
+    margin-bottom: 15px;
+}
+
+.experience-item::before,
+.education-item::before {
+    content: "•";
+    position: absolute;
+    left: 0;
+    top: 0;
+    color: #000 !important;
+    font-size: 1.2em;
+}
+
+/* === Links === */
+a {
+    color: #000 !important;
+    text-decoration: underline !important;
+}
+
+/* === Blockquote === */
+blockquote {
+    font-style: italic;
+    border-left: 3px solid #000 !important;
+    padding-left: 10px;
+    color: #000 !important;
+    background: none !important;
+}
+
+/* === Print / Download Export === */
+@media print {
+    .resume-container {
+        background: #fff !important;
+        color: #000 !important;
+        box-shadow: none !important;
+        border: 1px solid #000 !important;
+    }
+
+    * {
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+    }
+}
+
+/* HOME BUTTON */
+.home-btn {
+    background-color: #002147 !important; /* dark navy */
+    color: #ffffff !important;
+    border: none !important;
+    padding: 8px 18px !important; /* increased padding for better look */
+    font-size: 0.95em !important;
+    border-radius: 5px !important;
+    cursor: pointer !important;
+    display: inline-block !important;
+    text-align: center !important;
+    box-shadow: none !important;
+}
+
+.home-btn:hover {
+    background-color: #003366 !important;
+    color: #ffffff !important;
+}
+
+/* DOWNLOAD BUTTON */
+.download-btn {
+    background-color: #002147 !important; /* dark navy */
+    color: #ffffff !important;
+    border: none !important;
+    padding: 8px 18px !important; /* increased padding for balanced look */
+    font-size: 0.95em !important;
+    border-radius: 5px !important;
+    cursor: pointer !important;
+    display: block !important;
+    margin: 15px auto 0 auto !important; /* centered */
+    width: fit-content !important;
+    box-shadow: none !important;
+}
+
+.download-btn:hover {
+    background-color: #003366 !important;
+    color: #ffffff !important;
+}

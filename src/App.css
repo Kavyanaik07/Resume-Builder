@@ -1,0 +1,51 @@
+.app-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 20px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.main-content {
+  width: 100%;
+}
+
+.form-and-resume {
+  display: flex;
+  gap: 20px;
+  width: 100%;
+  height: calc(100vh - 40px);
+  box-sizing: border-box;
+}
+
+.form-wrapper {
+  flex: 1 1 40%; /* Slightly larger form area */
+  min-width: 380px; /* Prevents from shrinking too much */
+  background-color: #f9f9fb;
+  padding: 20px;
+  border-radius: 12px;
+  overflow-y: auto;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.resume-wrapper {
+  flex: 1 1 60%; /* Resume takes remaining space */
+  min-width: 500px;
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 12px;
+  overflow-y: auto;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.input-error {
+  border-color: #ff4d4f;
+}
+
+.error-text {
+  color: #ff4d4f;
+  font-size: 0.8rem;
+  margin-top: -5px;
+  margin-bottom: 10px;
+}
